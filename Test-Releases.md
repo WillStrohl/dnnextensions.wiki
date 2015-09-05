@@ -1,3 +1,9 @@
+There aren't any built-in tests yet. In general, feel free to follow the guidelines below to test.  Steps and use cases specific to each extension will be found below too.
+
+1. Install and/or upgrade the extension
+2. Test all of the available features
+3. [Create an issue for any issues you find](https://github.com/hismightiness/dnnextensions/wiki/Create-Issues-or-Ideas)
+
 Please see the respective pages below for how to **TEST** each extension.
 
 * [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-oEmbed-Wrapper)
