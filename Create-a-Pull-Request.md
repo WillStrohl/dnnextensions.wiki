@@ -1,0 +1,11 @@
+Pull requests are required for all people that want to participate in the development process - even if you are a project Collaborator.
+
+## Before Your Begin Writing Code
+
+Please don't just begin writing code. 
+
+First, [create or update an issue](https://github.com/hismightiness/dnnextensions/wiki/Create-Issues-or-Ideas). 
+
+From there, we will collaborate with each other and other people in the project. 
+
+Once we all agree on the direction for the update(s), feel free to work tirelessly on your update(s).
