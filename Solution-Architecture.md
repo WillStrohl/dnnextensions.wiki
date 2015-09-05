@@ -1,7 +1,7 @@
 ## Solution Architecture
 
-You'll find a database backup in the Assets folder.  This should be used as your starting point, as defined in 
-the Getting Started section above.
+You'll find a database backup in the Assets folder.  This should be used as your starting point, as defined on 
+the [Write Code](https://github.com/hismightiness/dnnextensions/wiki/Write-Code).
 
 ### Configuration Files Solution Folder
 
