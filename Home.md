@@ -17,7 +17,7 @@ You can [read more about this project and view/download the slide deck from my b
 * Create UI/UX
 * [Write Code](https://github.com/hismightiness/dnnextensions/wiki/Write-Code)
 * Debug Code
-* Create a Pull Request
+* [Create a Pull Request](https://github.com/hismightiness/dnnextensions/wiki/Create-a-Pull-Request)
 
 ---
 
