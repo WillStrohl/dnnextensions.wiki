@@ -20,9 +20,11 @@ I'm very excited for and interested in any feedback, questions, issues, or ideas
 Please report issues in the following format. This helps to reproduce the issue, and it helps to remind even yourself what the issue is later, if a lot of time has transpired.  If you have screenshots, please try to include the entire screen.
 
 **Description**
+
 This is a full description of the problem. Please be as descriptive as possible. Assume nothing. 
 
 **Steps To Reproduce the Issue**
+
 1. Clear
 2. Steps
 3. to 
@@ -31,7 +33,9 @@ This is a full description of the problem. Please be as descriptive as possible.
 6. Issue
 
 **Expected Behavior**
+
 When the issue happened, what did you think should have happened?
 
 **Actual Behavior**
+
 Describe what happened instead in as much detail as possible.
