@@ -6,6 +6,20 @@ very useful MSBuild scripts.  I've presented this as a topic at DNNCon Palm Beac
 
 You can [read more about this project and view/download the slide deck from my blog](http://www.willstrohl.com/Blog/PostId/731/DNNCon-Presentation-Flexible-Project-Setup-for-Teams-and-Complicated-Applications).
 
+---
+
+## How You Can Help
+
+* Install and use the extensions (see below)
+* [Create Issues (ideas OR bugs)](https://github.com/hismightiness/dnnextensions/issues)
+* Test Releases
+* Create UI/UX
+* [Write Code](https://github.com/hismightiness/dnnextensions/wiki/Write-Code)
+* Debug Code
+* Create a Pull Request
+
+---
+
 ## Project Distribution Locations
 
 New releases are going to be posted here, in [the Releases section](https://github.com/hismightiness/dnnextensions/releases). If you don't see a current release, then you'll find it at the old project location below.
@@ -26,14 +40,3 @@ New releases are going to be posted here, in [the Releases section](https://gith
 * [DNN Parallax Skin](https://dnnparallax.codeplex.com/)
 * [Future Gravity Skin](https://futuregravity.codeplex.com/)
 * [DNN Widget Suite](https://dnnwidgets.codeplex.com/)
-
----
-
-## How You Can Help
-
-* [Create Issues (ideas OR bugs)](https://github.com/hismightiness/dnnextensions/issues)
-* Test Releases
-* Create UI/UX
-* [Write Code](https://github.com/hismightiness/dnnextensions/wiki/Write-Code)
-* Debug Code
-* Create a Pull Request
