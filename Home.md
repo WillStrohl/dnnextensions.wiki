@@ -10,7 +10,7 @@ You can [read more about this project and view/download the slide deck from my b
 
 ## How You Can Help
 
-* Install and use the extensions (see below)
+* [Install and use the extensions (see below)](https://github.com/hismightiness/dnnextensions/wiki/Install-and-Use-the-Extensions)
 * [Create Issues (ideas OR bugs)](https://github.com/hismightiness/dnnextensions/issues)
 * [Write documentation](https://github.com/hismightiness/dnnextensions/wiki/Write-Documentation)
 * Test Releases
