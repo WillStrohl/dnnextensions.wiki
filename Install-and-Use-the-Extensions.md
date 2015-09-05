@@ -1,0 +1,18 @@
+Please see the respective pages below for how to use each extension.
+
+* [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Using-the-oEmbed-Wrapper)
+* [DNN Google Hangout Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Hangout-Module)
+* [DNN Media Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Media-Module)
+* [User Group Labs: Meta Data Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-User-Group-Labs-Meta-Data-Module)
+* [User Group Labs: My Groups Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-User-Group-Labs-My-Groups-Module)
+* [User Group Labs: Group Data Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-User-Group-Labs-Group-Data-Module)
+* [Contact Collector Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Contact-Collector-Module)
+* [Content Slider Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Content-Slider-Module)
+* [Content Injection Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Content-Injection-Module)
+* [Lightbox Gallery Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Lightbox-Gallery-Module)
+* [Open Graph Protocol Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Open-Graph-Protocol-MOdule)
+* [DNN Demo Skin Objects](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Demo-Skin-Object)
+* [PrismJS Skin Object](https://github.com/hismightiness/dnnextensions/wiki/Using-the-PrismJS-Skin-Object)
+* [DNN Parallax Skin](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Parallax-Skin)
+* [Future Gravity Skin](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Future-Gravity-Skin)
+* [DNN Widget Suite](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Widget-Suite)
