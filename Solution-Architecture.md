@@ -10,7 +10,8 @@ This solution folder contains the common configuration files for the entire solu
 ### Libraries Solution Folder
 
 This folder should contain all of the class library projects that will be used across the various modules.  
-These projects should contain any code that will be common across two or more modules.
+
+These projects should contain any code that will be common across two or more extensions.
 
 ### Modules Solution Folder
 
