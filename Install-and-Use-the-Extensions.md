@@ -1,4 +1,4 @@
-Please see the respective pages below for how to use each extension.
+Please see the respective pages below for how to **USE** each extension.
 
 * [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Using-the-oEmbed-Wrapper)
 * [DNN Google Hangout Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Hangout-Module)
