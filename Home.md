@@ -6,13 +6,7 @@ very useful MSBuild scripts.  I've presented this as a topic at DNNCon Palm Beac
 
 You can [read more about this project and view/download the slide deck from my blog](http://www.willstrohl.com/Blog/PostId/731/DNNCon-Presentation-Flexible-Project-Setup-for-Teams-and-Complicated-Applications).
 
-## Included Projects
-
-This is simply the source code repository for several of the projects I maintain or assist with. The 
-distribution for these projects primarily happens at CodePlex.  The installable form of these projects 
-can be found at the links below.
-
-### Project Distribution Locations
+## Project Distribution Locations
 
 New releases are going to be posted here, in [the Releases section](https://github.com/hismightiness/dnnextensions/releases). If you don't see a current release, then you'll find it at the old project location below.
 
