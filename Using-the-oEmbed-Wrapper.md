@@ -1,0 +1,1 @@
+There's no documentation here yet... Please feel free to [write some documentation for everyone to benefit from](https://github.com/hismightiness/dnnextensions/wiki/Write-Documentation).
