@@ -14,6 +14,8 @@ can be found at the links below.
 
 ### Project Distribution Locations
 
+New releases are going to be posted here, in [the Releases section](https://github.com/hismightiness/dnnextensions/releases). If you don't see a current release, then you'll find it at the old project location below.
+
 * [oEmbed Wrapper for .Net](https://oembed.codeplex.com/)
 * [DNN Google Hangout Module](https://dnnhangout.codeplex.com/)
 * [DNN Media Module](https://dnnmedia.codeplex.com/)
