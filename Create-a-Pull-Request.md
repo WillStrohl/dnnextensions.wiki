@@ -9,3 +9,6 @@ First, [create or update an issue](https://github.com/hismightiness/dnnextension
 From there, we will collaborate with each other and other people in the project. 
 
 Once we all agree on the direction for the update(s), feel free to work tirelessly on your update(s).
+
+## Creating a Pull Request
+
