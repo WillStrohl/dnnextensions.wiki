@@ -12,3 +12,6 @@ Once we all agree on the direction for the update(s), feel free to work tireless
 
 ## Creating a Pull Request
 
+Please only submit PR's from [branches](https://help.github.com/articles/about-branches/) that were created specifically for your update.
+
+Make sure you clearly comment what your updates are, and which [Issues they're related to](https://help.github.com/articles/closing-issues-via-commit-messages/).
