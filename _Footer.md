@@ -1,6 +1,6 @@
 Project Owner: [Will Strohl](http://www.willstrohl.com) | [@WillStrohl](https://twitter.com/willstrohl) 
 
-Project Contributors: 
+Project Participants: 
 
 * [Richard Howells](http://www.dynamisys.co.uk/)
 * [Ralph Williams](http://ralphwilliams.com/) | [@RalphWilliams](https://twitter.com/ralphwilliams)
