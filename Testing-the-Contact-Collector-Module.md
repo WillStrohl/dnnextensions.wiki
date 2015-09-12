@@ -15,6 +15,11 @@
 * View contacts before adding any contacts
 * View contacts after saving one or more contacts
 * Export contacts after saving one or more contacts - once for each export option
+* Export the module and import on another page
+* Export the module and import on another site with the same version module
+* Export an earlier version of the module and import on another site with the current version of the module
+* Export a site template after having added and configured the current version module, then import the site template on another site with the same version module
+* Export a site template with an earlier version of the module, after having added and configured the current version module, then import the site template on another site with the same version module
 
 ## Settings
 
