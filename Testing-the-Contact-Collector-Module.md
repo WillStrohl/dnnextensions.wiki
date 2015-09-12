@@ -12,4 +12,20 @@
 
 ## Administration 
 
-* View saved contacts
+* View contacts before adding any contacts
+* View contacts after saving one or more contacts
+* Export contacts after saving one or more contacts - once for each export option
+
+## Settings
+
+Add Contacts after:
+* Enabling required fields
+* Disabling required fields
+* Enabling comments
+* Disabling comments
+* Enabling CAPTCHA
+* Disabling CAPTCHA
+* Enabling emails for the contact
+* Disabling emails for the contact
+* Enabling emails for the administrator
+* Disabling emails for the administrator
