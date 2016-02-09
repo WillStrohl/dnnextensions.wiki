@@ -13,5 +13,20 @@ The following features are currently available for you to enjoy:
 * Manage volunteers and tasks assigned to volunteers
 * Organize and plan the agenda across all days of the event
 
-## Feature Roadmap
+## Feature Road Map
 If you want to see what features are planned and/or to just get an idea of where I want this module to go, [check out the related issues](https://github.com/hismightiness/dnnextensions/issues?utf8=%E2%9C%93&q=codecamp+is%3Aissue+is%3Aopen+).
+
+## General Documentation
+The following pages should help you get started with the module and help you organize a successful event.
+
+* General
+* Create/Edit Event
+* Registration
+* Speakers
+* Agenda
+* Time Slots
+* Tracks
+* Rooms
+* Volunteers
+* Volunteer Tasks
+* Templates
