@@ -4,7 +4,7 @@ The "Code Camp Events" module is an application that was built to be installed a
 This module will be useful if you're planning or organizing any in-person conference.  It comes with nearly all of the tools you need to organize and execute your conference.  It was built following the experiences and successful implementations seen across various code camps across the United States, open source events in Europe, and the DNNCon conference as well.
 
 ## Available Features
-The following features are currently available for you to enjoy:
+The following features are currently available for you to enjoy. They are listed in a typical order that you might want to follow when organizing any conference.
 
 * Create/manage primary conference information
 * Open/close registration
