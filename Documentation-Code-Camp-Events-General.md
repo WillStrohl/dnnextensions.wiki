@@ -22,4 +22,10 @@ When adding this module to a page, please note that this module is currently bui
 
 This module will then include the Bootstrap files on your behalf.  This is necessary due to the large number of Angular and Bootstrap dependencies it requires for the user experience you'll enjoy, as these dependencies all need to be added in a specific way. Allowing you to do this in the skin/theme will only make using the module a bit more difficult and time consuming.
 
+## Troubleshooting
+While every effort will always be attempted to be made to prevent errors from occurring, they will happen. When they do, you should always be able to find the errors in two places:
+
+* Event Viewer: This is important for all non-technical site admins to be able to articulate issues that may be occurring.
+* Web Service: The web services will always return error messages that should almost mirror what you see in the event viewer. However, the event viewer will always have more detailed information.
+
 [<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
