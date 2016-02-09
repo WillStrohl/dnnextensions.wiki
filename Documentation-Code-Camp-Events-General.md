@@ -1,5 +1,7 @@
 [<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
 
+# Code Camp Events Module: General Information
+
 The Code Camp Events module is built to be a "single page application" or SPA-style module. This allows you and your visitors to get instant feedback when interacting with any of the features available to you.  
 
 ## Administration
