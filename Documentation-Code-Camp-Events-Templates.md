@@ -24,7 +24,7 @@ For the initial release, you'll be expected to make all of your edits to these e
 # Editing Templates
 In order to edit templates, you should first have experience editing any site that employs a client-side binding framework like AngularJS or KnockoutJS. If you don't have this experience already, it will greatly add to your learning curve.
 
-When editing templates, nearly everything you'll want to edit should be self-explanatory.  The views are intentionally using as much HTML as possible, along with the expected bracket placeholders, such as {{codeCamp.BeginDate}}. Anything contained in these brackets are placeholders for the AngularJS rendering engine. Please see the AngularJS website to learn more about this, as necessary.
+When editing templates, nearly everything you'll want to edit should be self-explanatory.  The views are intentionally using as much HTML as possible, along with the expected bracket placeholders, such as `{{codeCamp.BeginDate}}`. Anything contained in these brackets are placeholders for the AngularJS rendering engine. Please see the AngularJS website to learn more about this, as necessary.
 
 Any changes you make to the templates will be reflected instantly on the site. So please be careful when applying your updates.  Always make sure you have an archived backup before performing any work, and especially before pushing these updates into your production environment.
 
