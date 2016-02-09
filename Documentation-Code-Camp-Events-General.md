@@ -7,6 +7,11 @@ When installing this module, please note that there's nothing additional you nee
 
 When you add this module to a page, there's nothing special that will need to be done. The module will prompt you for what it needs.
 
+## Open Source Philosophy
+Some of the cornerstones of a typical open source community/project include transparency, communication, and honesty. This module attempts to apply that philosophy to how it operates for you and any visitor to your event's landing pages.  
+
+As an example, this means that any speaker that submits sessions is automatically shown on the site, including all of their sessions. Once you choose your sessions and save your event's agenda, any unassigned speakers/sessions will no longer be shown on the site.  Another example is the ability for visitors to "vote" or express interest for sessions that they intend to attend.  However, this also helps you during your planning, and especially during the speaker/session selection process.
+
 ## Site Theme/Skin Page
 When adding this module to a page, please note that this module is currently built using Bootstrap version 3.3.5.  Your theme (skin) MUST be compatible with this version of bootstrap, but you should remove all references to including Bootstrap from your theme page.  This is often done by creating a copy of an existing theme page, and deleting the lines of code that include the Bootstrap CSS and JavaScript files.  This will only be necessary until DNN Platform includes the ability for you or I do do this in a more user-friendly way.
 
