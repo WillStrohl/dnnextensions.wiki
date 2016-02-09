@@ -11,6 +11,8 @@ The following features are currently available for you to enjoy. They are listed
 * Accept and manage speaker submissions
 * View and vote for speaker sessions
 * Manage volunteers and tasks assigned to volunteers
+* Specify and manage details around tracks (session themes)
+* Manage rooms and room capacity
 * Organize and plan the agenda across all days of the event
 
 ## Feature Road Map
