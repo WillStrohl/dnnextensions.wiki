@@ -8,8 +8,9 @@ When installing this module, please note that there's nothing additional you nee
 When you add this module to a page, there's nothing special that will need to be done. The module will prompt you for what it needs.
 
 ## Site Theme/Skin Page
-When adding this module to a page, please note that this module is currently built using Bootstrap version 3.3.5.  Your theme (skin) MUST be compatible with this version of bootstrap, but you should remove all references to including Bootstrap from your theme page.  This is often done by creating a copy of an existing theme page, and deleting the lines of code that include bootstrap.  This will only be necessary until DNN Platform includes the ability for you or I do do this in a more user-friendly way.
+When adding this module to a page, please note that this module is currently built using Bootstrap version 3.3.5.  Your theme (skin) MUST be compatible with this version of bootstrap, but you should remove all references to including Bootstrap from your theme page.  This is often done by creating a copy of an existing theme page, and deleting the lines of code that include the Bootstrap CSS and JavaScript files.  This will only be necessary until DNN Platform includes the ability for you or I do do this in a more user-friendly way.
 
 * https://dnntracker.atlassian.net/browse/DNN-8433
 * https://dnntracker.atlassian.net/browse/DNN-8434
 
+This module will then include the Bootstrap files on your behalf.  This is necessary due to the large number of Angular and Bootstrap dependencies it requires for the user experience you'll enjoy, as these dependencies all need to be added in a specific way. Allowing you to do this in the skin/theme will only make using the module a bit more difficult and time consuming.
