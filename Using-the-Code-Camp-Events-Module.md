@@ -19,7 +19,7 @@ If you want to see what features are planned and/or to just get an idea of where
 ## General Documentation
 The following pages should help you get started with the module and help you organize a successful event.
 
-* General
+* [General](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module/General)
 * Create/Edit Event
 * Registration
 * Speakers
