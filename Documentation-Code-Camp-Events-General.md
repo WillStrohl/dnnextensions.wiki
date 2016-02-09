@@ -14,3 +14,5 @@ When adding this module to a page, please note that this module is currently bui
 * https://dnntracker.atlassian.net/browse/DNN-8434
 
 This module will then include the Bootstrap files on your behalf.  This is necessary due to the large number of Angular and Bootstrap dependencies it requires for the user experience you'll enjoy, as these dependencies all need to be added in a specific way. Allowing you to do this in the skin/theme will only make using the module a bit more difficult and time consuming.
+
+[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
