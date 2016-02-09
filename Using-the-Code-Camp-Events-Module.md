@@ -20,14 +20,14 @@ If you want to see what features are planned and/or to just get an idea of where
 The following pages should help you get started with the module and help you organize a successful event.
 
 * [General](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-General)
-* Create/Edit Event
-* Registration
-* Speakers
-* Agenda
-* Time Slots
-* Tracks
-* Rooms
-* Volunteers
-* Volunteer Tasks
-* Templates
-* Settings
+* [Create/Edit Event](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Create-Edit-Event)
+* [Registration](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Registration)
+* [Speakers](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Speakers)
+* [Agenda](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Agenda)
+* [Time Slots](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Time-Slots)
+* [Tracks](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Tracks)
+* [Rooms](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Rooms)
+* [Volunteers](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Volunteers)
+* [Volunteer Tasks](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Volunteer-Tasks)
+* [Templates](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Templates)
+* [Settings](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Settings)
