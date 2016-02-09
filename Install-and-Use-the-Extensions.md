@@ -1,5 +1,6 @@
 Please see the respective pages below for how to **USE** each extension.
 
+* [Code Camp Events Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
 * [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Using-the-oEmbed-Wrapper)
 * [DNN Google Hangout Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Hangout-Module)
 * [DNN Media Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Media-Module)
