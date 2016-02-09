@@ -1,3 +1,5 @@
+# Code Camp Events Module
+
 The "Code Camp Events" module is an application that was built to be installed and used in any DNN (DotNetNuke) website, version 8.0.0 and newer.  While this module follows a real-world use case, it was built as part of the DNN 8 SPA/MVA module contest.
 
 ## Why Use This Module?
