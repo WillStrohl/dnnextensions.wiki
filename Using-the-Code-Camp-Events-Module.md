@@ -12,3 +12,6 @@ The following features are currently available for you to enjoy:
 * View and vote for speaker sessions
 * Manage volunteers and tasks assigned to volunteers
 * Organize and plan the agenda across all days of the event
+
+## Feature Roadmap
+If you want to see what features are planned and/or to just get an idea of where I want this module to go, [check out the related issues](https://github.com/hismightiness/dnnextensions/issues?utf8=%E2%9C%93&q=codecamp+is%3Aissue+is%3Aopen+).
