@@ -33,4 +33,4 @@ The following pages should help you get started with the module and help you org
 8. [Rooms](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Rooms)
 9. [Volunteers](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Volunteers)
 10. [Time Slots](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Time-Slots)
-11. [Agenda](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Agenda)
+11. Agenda (this gets created automatically, see all steps/areas above)
