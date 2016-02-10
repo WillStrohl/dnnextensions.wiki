@@ -30,6 +30,12 @@ There are a number of views in this module that require an additional level of s
 
 ![](http://hismightiness.github.io/dnnextensions/images/Documentation/Code-Camp/01-security-01.png)
 
+If you feel you're supposed to have access to that view, ensure the following:
+
+* You're logged in; and
+* Your user account is an admin; or
+* Your user account is given "edit" permissions to the module.
+
 ## Troubleshooting
 While every effort will always be attempted to be made to prevent errors from occurring, they will happen. When they do, you should always be able to find the errors in two places:
 
