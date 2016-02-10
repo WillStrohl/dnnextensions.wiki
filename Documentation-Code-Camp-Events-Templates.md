@@ -1,4 +1,4 @@
-[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
+[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module#general-documentation)
 
 # Code Camp Events Module: Templates
 This module utilizes HTML-based templates to make it super easy to edit. This empowers your designers to be able to apply nearly any design changes they can imagine.  Before you get started editing the templates, please note the following built-in dependencies.
@@ -33,4 +33,4 @@ Please note that any changes you make to the templates will be overwritten on up
 
 Once you do, it is always suggested that you compare your templates to the templates that come installed by default to determine if there are any updates that you might wish to merge into your own custom template package.
 
-[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
+[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module#general-documentation)
