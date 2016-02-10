@@ -32,6 +32,5 @@ The following pages should help you get started with the module and help you org
 7. [Tracks](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Tracks)
 8. [Rooms](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Rooms)
 9. [Volunteers](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Volunteers)
-10. [Volunteer Tasks](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Volunteer-Tasks)
-11. [Time Slots](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Time-Slots)
-12. [Agenda](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Agenda)
+10. [Time Slots](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Time-Slots)
+11. [Agenda](https://github.com/hismightiness/dnnextensions/wiki/Documentation-Code-Camp-Events-Agenda)
