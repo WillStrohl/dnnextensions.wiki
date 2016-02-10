@@ -1,4 +1,4 @@
-[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
+[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module#general-documentation)
 
 # Code Camp Events Module: General Information
 
@@ -31,4 +31,4 @@ While every effort will always be attempted to be made to prevent errors from oc
 * Event Viewer: This is important for all non-technical site admins to be able to articulate issues that may be occurring.
 * Web Service: The web services will always return error messages that should almost mirror what you see in the event viewer. However, the event viewer will always have more detailed information.
 
-[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module)
+[<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module#general-documentation)
