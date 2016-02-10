@@ -23,6 +23,10 @@ If you add too many sessions, you can delete them as easily as you added them.
 
 ![](http://hismightiness.github.io/dnnextensions/images/Documentation/Code-Camp/04-speaker-registration-04.png)
 
+Once you save your speaker/session submission, you'll see it in the list of potential speakers.
+
+![](http://hismightiness.github.io/dnnextensions/images/Documentation/Code-Camp/04-speaker-registration-05.png)
+
 Don't worry, if you want to update your profiles or sessions abstracts later, you can.  Just come back here and make any updates you want.
 
 [<< Back to Code Camp Events Documentation](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Code-Camp-Events-Module#general-documentation)
