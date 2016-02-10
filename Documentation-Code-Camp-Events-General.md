@@ -25,6 +25,11 @@ This module will then include the Bootstrap files on your behalf.  This is neces
 ## Site Development
 It's highly suggested that you add the module to a page that's not accessible by the general public.  Then, perform as much configuration as possible prior to making the page available to your general audience. 
 
+## Security
+There are a number of views in this module that require an additional level of security. These features are protected in the site itself, as well as in the API that communicates with the respective views. If someone attempts to access a view without appropriate permissions, they'll see a message similar to that seen below.  The API will give a different message/error, but you won't see that reported like this.
+
+![](http://hismightiness.github.io/dnnextensions/images/Documentation/Code-Camp/01-security-01.png)
+
 ## Troubleshooting
 While every effort will always be attempted to be made to prevent errors from occurring, they will happen. When they do, you should always be able to find the errors in two places:
 
