@@ -4,6 +4,9 @@ The "Code Camp Events" module is an application that was built to be installed a
 
 [![Code Camp Events Module](http://img.youtube.com/vi/mshuggfwmt0/0.jpg)](http://www.youtube.com/watch?v=mshuggfwmt0)
 
+## Dedication
+This module was originally being built during the last days I had with my soulmate, before she passed away. This module is dedicated to her, my beautiful and amazing [Sabrina Wall](http://sabrinawall.com).
+
 ## Why Use This Module?
 This module will be useful if you're planning or organizing any in-person conference.  It comes with nearly all of the tools you need to organize and execute your conference.  It was built following the experiences and successful implementations seen across various code camps across the United States, open source events in Europe, and the DNNCon conference as well.
 
