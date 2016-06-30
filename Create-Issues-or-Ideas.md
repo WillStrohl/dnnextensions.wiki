@@ -19,6 +19,10 @@ I'm very excited for and interested in any feedback, questions, issues, or ideas
 
 Please report issues in the following format. This helps to reproduce the issue, and it helps to remind even yourself what the issue is later, if a lot of time has transpired.  If you have screenshots, please try to include the entire screen.
 
+**Software Versions**
+* DNN Version/SKU:  (e.g., DNN Platform 7.4.2)
+* Module Name v01.00.00
+
 **Description**
 
 This is a full description of the problem. Please be as descriptive as possible. Assume nothing. 
