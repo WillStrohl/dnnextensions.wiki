@@ -1,6 +1,6 @@
-# DNN Disqus Module
+# Disqus Comments Module
 
-The DNN Disqus module is a DNN-based integration with the popular Disqus comments/forums engine.
+The Disqus Comments module is a DNN-based integration with the popular Disqus comments/forums engine.
 
 ## Why Use This Module?
 This module will be useful if you're planning to allow comments to be submitted by visitors on your site.  Disqus is by far one of the most feature-complete comment engines available, which makes this module an important part of any social-friendly website.
