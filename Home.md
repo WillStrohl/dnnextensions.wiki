@@ -23,11 +23,9 @@ You can [read more about this project and view/download the slide deck from my b
 
 ## Project Distribution Locations
 
-New releases are going to be posted here, in [the Releases section](https://github.com/hismightiness/dnnextensions/releases). If you don't see a current release, then you'll find it at the old project location below.
+New releases are going to be posted here, in [the Releases section](https://github.com/hismightiness/dnnextensions/releases) or in [the main DNNExtensions GitHub page[(http://hismightiness.github.io/dnnextensions/). If you don't see a current release, then you'll find it at the old project location below.
 
 * [Contact Collector Module](https://wnscontact.codeplex.com/)
-* [Content Injection Module](https://wnsinj.codeplex.com/)
-* [Content Slider Module](https://dnncontentslider.codeplex.com/)
 * [DNN Demo Skin Objects](https://dnndemoso.codeplex.com/)
 * [DNN Google Hangout Module](https://dnnhangout.codeplex.com/)
 * [DNN Media Module](https://dnnmedia.codeplex.com/)
