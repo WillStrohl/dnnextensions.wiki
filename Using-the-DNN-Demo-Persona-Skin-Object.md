@@ -30,12 +30,16 @@ Next, copy and paste the following code into your DNN skin.  There are no parame
 
 *ASCX Skins*
 
-`<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersona.ascx" %>`
-`<wns:DEMOPERSONA id="DemoPersona" runat="server" />`
+```html
+<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersona.ascx" %>
+<wns:DEMOPERSONA id="DemoPersona" runat="server" />
+```
 
 *HTML Skins*
 
-`<object id="DemoPersona" codetype="dotnetnuke/server" codebase="DemoPersona"></object>`
+```html
+<object id="DemoPersona" codetype="dotnetnuke/server" codebase="DemoPersona"></object>
+```
 
 ## How to Customize the HTML
 
