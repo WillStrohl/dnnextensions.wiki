@@ -1,3 +1,5 @@
+[<< back to the Demo Skin Object home](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Demo-Skin-Object)
+
 The Demo Persona Skin Object injects a CSS-changeable footer bar that overlays the page in DNN when a user is logged in.  By default, it allows you to display their profile picture, bio, and display name.  However, it is templated so that you can change the HTML and use any other token that you'd like.
 
 _Please Note_: There's also another version of this skin object that allows you to impersonate or switch user accounts.
