@@ -1,4 +1,6 @@
-The Demo Persona SkinObject injects a CSS-changeable footer bar that overlays the page in DNN when a user is logged in.  By default, it allows you to display their profile picture, bio, and display name.  However, it is templated so that you can change the HTML and use any other token that you'd like.
+The Demo Persona Skin Object injects a CSS-changeable footer bar that overlays the page in DNN when a user is logged in.  By default, it allows you to display their profile picture, bio, and display name.  However, it is templated so that you can change the HTML and use any other token that you'd like.
+
+_Please Note_: There's also another version of this skin object that allows you to impersonate or switch user accounts.
 
 ![Demo Persona Skin Object Example](http://willstrohl.com/_GitHub/DNN-Demo-SO/01.01.01/demo-persona-example.png)
 
