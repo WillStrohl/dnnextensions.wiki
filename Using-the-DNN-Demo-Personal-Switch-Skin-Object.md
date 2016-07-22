@@ -32,12 +32,16 @@ Next, copy and paste the following code into your DNN skin.
 
 *ASCX Skins*
 
-`<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersonaSwitch.ascx" %>`
-`<wns:DEMOPERSONA id="DemoPersonaSwitch" runat="server" />`
+```html
+<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersonaSwitch.ascx" %>
+<wns:DEMOPERSONA id="DemoPersonaSwitch" runat="server" />
+```
 
 *HTML Skins*
 
-`<object id="DemoPersonaSwitch" codetype="dotnetnuke/server" codebase="DemoPersonaSwitch"></object>`
+```html
+<object id="DemoPersonaSwitch" codetype="dotnetnuke/server" codebase="DemoPersonaSwitch"></object>
+```
 
 ## Parameters
 
@@ -52,15 +56,19 @@ The following examples will include Superusers and members of a security role ca
 
 *ASCX Skins*
 
-`<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersonaSwitch.ascx" %>`
-`<wns:DEMOPERSONA id="DemoPersonaSwitch" runat="server" IncludeSuperusers="true" SecurityRole="Employees" />`
+```html
+<%@ Register TagPrefix="wns" TagName="DEMOPERSONA" Src="~/DesktopModules/WillStrohl.DemoSO/DemoPersonaSwitch.ascx" %>
+<wns:DEMOPERSONA id="DemoPersonaSwitch" runat="server" IncludeSuperusers="true" SecurityRole="Employees" />
+```
 
 *HTML Skins*
 
-`<object id="DemoPersonaSwitch" codetype="dotnetnuke/server" codebase="DemoPersonaSwitch">`
-	`<param name="IncludeSuperusers" value="true" />`
-	`<param name="SecurityRoles" value="Employees" />`
-`</object>`
+```html
+<object id="DemoPersonaSwitch" codetype="dotnetnuke/server" codebase="DemoPersonaSwitch">
+	<param name="IncludeSuperusers" value="true" />
+	<param name="SecurityRoles" value="Employees" />
+</object>
+```
 
 ## How to Customize the HTML
 
