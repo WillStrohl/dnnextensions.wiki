@@ -6,5 +6,5 @@ The Skin Objects in this project have the goal of providing an easier way for pr
 
 Documentation for the following Skin Objects:
 
-* [Demo Persona](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Demo-Persona-Skin-Object)
-* [DemoPersonaSwitch]
+* [Demo Persona Skin Object](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Demo-Persona-Skin-Object)
+* [Demo Persona Switch Skin Object](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Demo-Personal-Switch-Skin-Object)
