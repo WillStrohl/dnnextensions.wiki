@@ -15,8 +15,8 @@ C:\Websites\Development\
 
 ### DNN / DotNetNuke
 
-This solution is currently being built against DNN 07.03.04.  It is the latest production version that's stable 
-enough to use. When 07.04.01 comes, we might upgrade to that.
+All new development is currently being built against DNN 08.00.03.  It is the latest production version that's stable 
+enough to use.
 
 http://dotnetnuke.codeplex.com/releases/view/137325
 
