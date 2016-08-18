@@ -4,7 +4,7 @@
 2. You should create a website folder where your project will be. This can be anywhere on your system.  My environment is in 
 C:\Websites\Development\
 3. Clone the repository into that folder
-4. Create a new folder in the root:  _Website_
+4. Create a new folder in the root:  _Website_  This would make the path C:\Websites\Development\Website\ in my environment.
 5. Install DNN 8.0.3 into the Website folder just like you would for any other DNN site
 6. Update IIS and your local HOSTS file to point to http://dnndev.me
 7. Write code.
