@@ -18,7 +18,7 @@ C:\Websites\Development\
 All new development is currently being built against DNN 08.00.03.  It is the latest production version that's stable 
 enough to use.
 
-http://dotnetnuke.codeplex.com/releases/view/137325
+[Download DNN Platform version 08.00.03](http://dotnetnuke.codeplex.com/releases/view/621771)
 
 Be sure that you get the file permissions properly assigned to the folders when you install DNN.
 
