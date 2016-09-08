@@ -1,6 +1,6 @@
 In general, all extensions should be installed exactly the same way.  The 3-minute video below will help you do that.
 
-[How to Install Extension in DNN](https://www.youtube.com/watch?v=5QQdNbvSGok)
+[How to Install Extensions in DNN](https://www.youtube.com/watch?v=5QQdNbvSGok)
 
 Please see the respective pages below for how to **USE** each extension.
 
