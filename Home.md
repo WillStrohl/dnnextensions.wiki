@@ -28,7 +28,7 @@ New releases are going to be posted here, in [the Releases section](https://gith
 * [Contact Collector Module](https://wnscontact.codeplex.com/)
 * [DNN Demo Skin Objects](https://dnndemoso.codeplex.com/)
 * [DNN Google Hangout Module](https://dnnhangout.codeplex.com/)
-* [DNN Media Module](https://dnnmedia.codeplex.com/)
+* [DNN Media Module](https://github.com/DNNCommunity/DNN.Media)
 * [DNN Parallax Skin](https://dnnparallax.codeplex.com/)
 * [DNN Widget Suite](https://dnnwidgets.codeplex.com/)
 * [Future Gravity Skin](https://futuregravity.codeplex.com/)
