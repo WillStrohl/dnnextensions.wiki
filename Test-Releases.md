@@ -8,7 +8,7 @@ Please see the respective pages below for how to **TEST** each extension.
 
 * [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-oEmbed-Wrapper)
 * [DNN Google Hangout Module](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-DNN-Hangout-Module)
-* [DNN Media Module](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-Media-Module)
+* [DNN Media Module](https://github.com/DNNCommunity/DNN.Media/wiki/Test-Releases)
 * [User Group Labs: Meta Data Module](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-User-Group-Labs-Meta-Data-Module)
 * [User Group Labs: My Groups Module](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-User-Group-Labs-My-Groups-Module)
 * [User Group Labs: Group Data Module](https://github.com/hismightiness/dnnextensions/wiki/Testing-the-User-Group-Labs-Group-Data-Module)
