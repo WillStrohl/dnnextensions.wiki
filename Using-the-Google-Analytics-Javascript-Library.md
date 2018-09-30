@@ -5,4 +5,8 @@ How do you use the Google Analytics Autotrack Javascript Library extension?  It'
   - [When using DNN 9.xx](https://upendoventures.com/Blog/adding-universal-google-analytics-to-dnn-9-1)
   - [When using earlier versions of DNN](https://hotcakescommerce.zendesk.com/hc/en-us/articles/208090386-How-to-update-your-Google-tracking-script-to-be-the-latest-version)
 3. Update your Google Analytics script (SiteAnalytics.config) [using the Configuration Manager](https://www.youtube.com/watch?v=uxkuoBTQBpk&t=35s&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk&index=11) to [use the plugins you desire](https://github.com/googleanalytics/autotrack/blob/master/README.md#plugins).
-4. Save your updates and check your GA dashboard in 24 hours to see the new data being tracked.
+4. Save your updates.
+5. Add a reference to this library using your preferred method.
+  - Add it to your theme using CRM markup
+  - Add it programmatically in a theme or module using CRM in code-behind
+6. Check your GA dashboard in 24 hours to see the new data being tracked.
