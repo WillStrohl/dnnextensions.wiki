@@ -8,5 +8,9 @@ How do you use the Google Analytics Autotrack Javascript Library extension?  It'
 4. Save your updates.
 5. Add a reference to this library using your preferred method.
   - Add it to your theme using CRM markup
+`<%@ Register TagPrefix="dnn" Namespace="DotNetNuke.Web.Client.ClientResourceManagement" Assembly="DotNetNuke.Web.Client" %>`
+'<dnn:DnnJsInclude ID="GAAutotrack" Name="GoogleAnalytics-Autotrack" runat="server" />'
   - Add it programmatically in a theme or module using CRM in code-behind
+`using DotNetNuke.Framework.JavaScriptLibraries;`
+`JavaScript.RequestRegistration("GoogleAnalytics-Autotrack");'
 6. Check your GA dashboard in 24 hours to see the new data being tracked.
