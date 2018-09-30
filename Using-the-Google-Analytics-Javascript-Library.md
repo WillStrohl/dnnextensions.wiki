@@ -1,1 +1,8 @@
-Placeholder
+How do you use the Google Analytics Autotrack Javascript Library extension?  It's simple:
+
+1. Install it into DNN like you would any other extension.
+2. (Only if necessary) Update Google Analytics in DNN to use the Universal Analytics:
+  - [When using DNN 9.xx](https://upendoventures.com/Blog/adding-universal-google-analytics-to-dnn-9-1)
+  - [When using earlier versions of DNN](https://hotcakescommerce.zendesk.com/hc/en-us/articles/208090386-How-to-update-your-Google-tracking-script-to-be-the-latest-version)
+3. Update your Google Analytics script [using the Configuration Manager](https://www.youtube.com/watch?v=uxkuoBTQBpk&t=35s&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk&index=11) to [use the plugins you desire](https://github.com/googleanalytics/autotrack/blob/master/README.md#plugins).
+4. Save your updates and check your GA dashboard in 24 hours to see the new data being tracked.
