@@ -1,4 +1,12 @@
-How do you use the Google Analytics Autotrack Javascript Library extension?  It's simple:  
+## What is the Google Analytics Autotracker?  
+
+In the words of the project owners, "It provides default tracking for the interactions most people care about, and it provides several convenience features (e.g. declarative event tracking) to make it easier than ever to understand how people are interacting with your site."  
+
+Learn more about this project at [the Autotracker project home](https://github.com/googleanalytics/autotrack/blob/master/README.md)  
+
+## How do you use the Google Analytics Autotrack Javascript Library extension?  
+
+It's simple:  
 
 1. Install it into DNN like you would any other extension.  
 2. (Only if necessary) Update Google Analytics in DNN to use the Universal Analytics:  
