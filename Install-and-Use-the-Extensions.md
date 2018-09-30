@@ -15,6 +15,7 @@ Please see the respective pages below for how to **USE** each extension.
 * [DNN Parallax Skin](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Parallax-Skin)
 * [DNN Widget Suite](https://github.com/hismightiness/dnnextensions/wiki/Using-the-DNN-Widget-Suite)
 * [Future Gravity Skin](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Future-Gravity-Skin)
+* [Google Analytics Autotrack Javascript Library](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Google-Analytics-Javascript-Library)
 * [Lightbox Gallery Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Lightbox-Gallery-Module)
 * [oEmbed Wrapper for .Net](https://github.com/hismightiness/dnnextensions/wiki/Using-the-oEmbed-Wrapper)
 * [Open Graph Protocol Module](https://github.com/hismightiness/dnnextensions/wiki/Using-the-Open-Graph-Protocol-MOdule)
